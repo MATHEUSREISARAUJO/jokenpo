@@ -13,16 +13,16 @@ while continuar == "s":
     print (" Você escolheu: ", escolha_jogador )
     print ( " Computador escolheu: ", escolha_computador )
 
-if escolha_jogador == escolha_computador:
-    print("Empate, joguem novamente")
-elif (escolha_jogador == "pedra" and escolha_computador == "tesoura") or \
-     (escolha_jogador == "papel" and escolha_computador == "pedra") or \
-     (escolha_jogador == "tesoura" and escolha_computador == "papel"):
-    pontuacao_inicial += 10
-    print(f"Jogador venceu! Pontuação: {pontuacao_inicial}")
-else:
-    print("Você acabou de perder ")
+    if escolha_jogador == escolha_computador:
+        print("Empate, joguem novamente")
+    elif (escolha_jogador == "pedra" and escolha_computador == "tesoura") or \
+         (escolha_jogador == "papel" and escolha_computador == "pedra") or \
+         (escolha_jogador == "tesoura" and escolha_computador == "papel"):
+        pontuacao_inicial += 10
+        print(f"Jogador venceu! Pontuação: {pontuacao_inicial}")
+    else:
+        print("Você acabou de perder ")
 
     continuar = input("Continuar jogando (s/n)? ").lower()
     
-print(f"Sua pontuação total é,: {pontuacao_inicial}")
+print(f"Sua pontuação total é: {pontuacao_inicial}")
